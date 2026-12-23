@@ -32,6 +32,6 @@ I enjoy working through a project from its technical requirements and architectu
 
 ## Contact
 
-[GitHub profile](https://github.com/Hasan-ysn)
+[Email](mailto:hasan.yassin.eng@gmail.com) · [GitHub profile](https://github.com/Hasan-ysn)
 
 I am interested in internship opportunities and learning from engineering teams working on software and embedded systems.
